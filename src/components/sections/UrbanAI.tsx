@@ -3,13 +3,6 @@ import Image from "next/image";
 export default function UrbanAI() {
   return (
     <>
-      <div className="interlude">
-        <div className="container">
-          <p>DE LOS ESPACIOS PRIVADOS A LAS CIUDADES DEL MAÑANA</p>
-          <div className="interlude-line"></div>
-          <span aria-hidden="true">✳</span>
-        </div>
-      </div>
       <section
         className="product-section urban-section"
         id="urbanai"
@@ -50,55 +43,50 @@ export default function UrbanAI() {
               </span>
             </div>
             <div className="urban-visual-footer">
-              <span>DISEÑO DE MOVILIDAD INTELIGENTE</span>
-              <span>✦ · 02</span>
+              <span>EJEMPLO ILUSTRATIVO DE TRÁNSITO</span>
             </div>
           </div>
           <div className="split-copy reveal">
-            <p className="micro-label mint-text">PRÓXIMA FRONTERA · 02 / 04</p>
-            <span className="stage-label">VISIÓN DE DESARROLLO</span>
+            <span className="stage-label">PROYECTO EN DESARROLLO CONCEPTUAL</span>
             <h2 id="urban-title">
-              Urban<span>AI.</span>
-              <br />
-              Ciudades que <em>entienden</em> su movimiento.
+              UrbanAI — Movilidad inteligente
             </h2>
             <p>
-              Imaginamos infraestructura urbana capaz de convertir cámaras y
-              sensores en datos útiles para gestionar la movilidad, analizar
-              incidencias y apoyar decisiones de planificación vial.
+              Un proyecto para ayudar a comprender el tránsito, analizar el
+              movimiento de vehículos y ofrecer información útil para mejorar la
+              planificación vial.
             </p>
             <div className="feature-stacks">
               <div>
                 <span className="feature-icon">↗</span>
                 <div>
-                  <b>Analítica del tránsito</b>
+                  <b>Comprender el tránsito</b>
                   <small>
-                    Conteo, clasificación y tendencias de movilidad.
+                    Estudiar cuántos vehículos pasan y cómo se mueven.
                   </small>
                 </div>
               </div>
               <div>
                 <span className="feature-icon">⌁</span>
                 <div>
-                  <b>Información para semaforización</b>
+                  <b>Apoyar la planificación vial</b>
                   <small>
-                    Indicadores que pueden orientar mejoras del flujo urbano.
+                    Explorar información útil para organizar la circulación.
                   </small>
                 </div>
               </div>
               <div>
                 <span className="feature-icon">▦</span>
                 <div>
-                  <b>Evidencia para revisión</b>
+                  <b>Revisar situaciones importantes</b>
                   <small>
-                    Registro visual de situaciones viales, sujeto a evaluación
-                    humana.
+                    Facilitar la revisión humana de eventos de tránsito.
                   </small>
                 </div>
               </div>
             </div>
             <a className="text-link" href="#contacto">
-              Explorar una alianza para UrbanAI{" "}
+              Consultar sobre UrbanAI{" "}
               <span aria-hidden="true">↗</span>
             </a>
           </div>

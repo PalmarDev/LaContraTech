@@ -1,160 +1,57 @@
-import Image from "next/image";
+const services = [
+  {
+    title: "Páginas web y tiendas online",
+    description: "Creamos páginas y tiendas digitales para presentar tus productos, llegar a nuevos clientes y recibir solicitudes o pedidos.",
+    icon: "M3 5h18v14H3z M3 9h18 M6 7h.01 M9 7h.01 M8 13h8 M8 16h5",
+  },
+  {
+    title: "Aplicaciones y sistemas para empresas",
+    description: "Desarrollamos herramientas para administrar ventas, inventarios, clientes, reservas y otras actividades de tu negocio.",
+    icon: "M3 4h18v16H3z M3 9h18 M9 9v11 M12 13h6 M12 16h4",
+  },
+  {
+    title: "Inteligencia artificial y automatización",
+    description: "Te ayudamos a aprovechar la inteligencia artificial para analizar información, organizar tareas y simplificar procesos.",
+    icon: "M9 3h6v6H9z M3 15h6v6H3z M15 15h6v6h-6z M12 9v3 M6 15v-3h12v3",
+  },
+  {
+    title: "Cámaras y vigilancia inteligente",
+    description: "Combinamos cámaras y software para facilitar la supervisión de negocios, instalaciones y espacios importantes.",
+    icon: "M3 6h12v10H3z M15 9l6-3v10l-6-3 M9 16v4 M6 20h6 M6 10h6",
+  },
+  {
+    title: "Servidores, redes e instalaciones",
+    description: "Instalamos y configuramos equipos, cámaras, redes y servidores para apoyar las operaciones de tu empresa.",
+    icon: "M5 3h14v6H5z M5 12h14v6H5z M8 6h.01 M8 15h.01 M12 18v3 M7 21h10",
+  },
+  {
+    title: "Software personalizado",
+    description: "Si necesitas una aplicación que todavía no existe para tu negocio, podemos diseñarla y desarrollarla contigo.",
+    icon: "M4 4h6v6H4z M14 14h6v6h-6z M14 4h6v6h-6z M4 14h6v6H4z M10 7h4 M7 10v4 M17 10v4 M10 17h4",
+  },
+];
 
 export default function Desarrollo() {
   return (
-    <>
-      <section
-        className="dev-section"
-        id="desarrollo"
-        aria-labelledby="dev-title"
-      >
-        <div className="container dev-top reveal">
-          <p className="micro-label mint-text">
-            INGENIERÍA SIN FRONTERAS · 04 / 04
-          </p>
-          <span className="stage-label">SERVICIOS TECNOLÓGICOS</span>
-          <h2 id="dev-title">
-            Tu idea. <span>Nuestra ingeniería.</span>
-            <br />
-            Un mundo de posibilidades.
-          </h2>
-          <p>
-            Además de crear productos propios, desarrollamos soluciones
-            digitales para quienes necesitan que su tecnología se adapte a la
-            operación real de su negocio.
-          </p>
-        </div>
-        <div className="container dev-showcase reveal">
-          <div className="dev-showcase-visual">
-            <Image
-              src="/assets/software-escena.svg"
-              alt="Ilustración de un sistema empresarial con panel web, estadísticas y aplicación móvil"
-              loading="lazy"
-              sizes="(max-width: 900px) 100vw, 55vw"
-              width={1200}
-              height={720}
-              decoding="async"
-            />
-            <div className="dev-visual-floating">
-              <span>⌘</span>
-              <div>
-                <b>Del concepto al producto</b>
-                <small>Diseño · Desarrollo · Integración</small>
-              </div>
-            </div>
-          </div>
-          <div className="dev-showcase-copy">
-            <p>SOFTWARE PARA EL MUNDO REAL</p>
-            <h3>Sistemas hechos alrededor de tu negocio.</h3>
-            <div className="dev-solution-tags">
-              <span>Comercio</span>
-              <span>Hoteles</span>
-              <span>Educación</span>
-              <span>Salud</span>
-              <span>Logística</span>
-              <span>Instituciones</span>
-            </div>
-            <p>
-              Portales, plataformas de gestión, aplicaciones móviles,
-              automatizaciones, soluciones con IA y sistemas empresariales
-              desarrollados por etapas.
-            </p>
-            <a href="#contacto" className="text-link">
-              Cuéntanos qué necesitas <span aria-hidden="true">↗</span>
+    <section className="dev-section commercial-services" id="servicios" aria-labelledby="dev-title">
+      <div className="container commercial-heading reveal" id="desarrollo">
+        <h2 id="dev-title">¿Qué ofrecemos?</h2>
+        <p>Soluciones para comercios, emprendedores, hoteles, instituciones y empresas.</p>
+      </div>
+      <div className="container service-grid reveal">
+        {services.map((service) => (
+          <article className="service-card" key={service.title}>
+            <svg className="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d={service.icon} />
+            </svg>
+            <h3>{service.title}</h3>
+            <p>{service.description}</p>
+            <a className="text-link" href="#contacto" aria-label={`Consultar este servicio: ${service.title}`}>
+              Consultar este servicio <span aria-hidden="true">↗</span>
             </a>
-          </div>
-        </div>
-        <div className="container service-grid reveal">
-          <article className="service-card">
-            <span className="service-no">01 / SOFTWARE</span>
-            <div className="service-icon">⌘</div>
-            <h3>Plataformas web</h3>
-            <p>
-              Portales de clientes, tiendas, sistemas administrativos, paneles e
-              integraciones comerciales.
-            </p>
-            <span className="service-chip">Web · Full-stack</span>
           </article>
-          <article className="service-card">
-            <span className="service-no">02 / APLICACIONES</span>
-            <div className="service-icon">▣</div>
-            <h3>Aplicaciones móviles</h3>
-            <p>
-              Experiencias digitales para usuarios y equipos, conectadas con
-              servicios y procesos de negocio.
-            </p>
-            <span className="service-chip">App · Producto</span>
-          </article>
-          <article className="service-card">
-            <span className="service-no">03 / INTELIGENCIA</span>
-            <div className="service-icon">✳</div>
-            <h3>IA y automatización</h3>
-            <p>
-              Análisis de información, asistentes empresariales, visión por
-              computadora y flujos inteligentes.
-            </p>
-            <span className="service-chip">AI · Automatización</span>
-          </article>
-          <article className="service-card">
-            <span className="service-no">04 / BACKEND</span>
-            <div className="service-icon">≡</div>
-            <h3>APIs e integraciones</h3>
-            <p>
-              Sistemas seguros, conexiones entre plataformas y procesos que
-              escalan con el negocio.
-            </p>
-            <span className="service-chip">Java · Python · APIs</span>
-          </article>
-          <article className="service-card">
-            <span className="service-no">05 / INFRAESTRUCTURA</span>
-            <div className="service-icon">▤</div>
-            <h3>Servidores y redes</h3>
-            <p>
-              Arquitectura de servidores, despliegues, redes, cámaras, fibra
-              óptica y soluciones en sitio.
-            </p>
-            <span className="service-chip">Infra · Edge</span>
-          </article>
-          <article className="service-card">
-            <span className="service-no">06 / EVOLUCIÓN</span>
-            <div className="service-icon">↗</div>
-            <h3>Transformación digital</h3>
-            <p>
-              Diagnóstico, digitalización de operaciones, mejora de procesos y
-              evolución de sistemas existentes.
-            </p>
-            <span className="service-chip">Estrategia · Soporte</span>
-          </article>
-        </div>
-        <div className="container process reveal">
-          <div className="process-title">
-            <p className="micro-label">CÓMO TRABAJAMOS</p>
-            <h3>De una conversación a una solución.</h3>
-          </div>
-          <ol>
-            <li>
-              <span>01</span>
-              <b>Descubrimos</b>
-              <small>Escuchamos tu necesidad.</small>
-            </li>
-            <li>
-              <span>02</span>
-              <b>Diseñamos</b>
-              <small>Definimos arquitectura y experiencia.</small>
-            </li>
-            <li>
-              <span>03</span>
-              <b>Construimos</b>
-              <small>Desarrollamos por entregas.</small>
-            </li>
-            <li>
-              <span>04</span>
-              <b>Evolucionamos</b>
-              <small>Validamos y mejoramos.</small>
-            </li>
-          </ol>
-        </div>
-      </section>
-    </>
+        ))}
+      </div>
+    </section>
   );
 }

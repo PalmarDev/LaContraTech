@@ -3,17 +3,17 @@ import "./globals.css";
 import { siteUrl } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "La Contra Tech, C.A. — Tecnología con visión de futuro",
+  title: "La Contra Tech, C.A. — Páginas web, sistemas y tecnología para tu negocio",
   description:
-    "Tecnología, inteligencia artificial y software a medida. Conoce Pendiente, UrbanAI, Abel y nuestras soluciones para empresas.",
+    "Desarrollamos páginas web, tiendas online, aplicaciones y sistemas para empresas. Inteligencia artificial, cámaras inteligentes, servidores e instalaciones.",
   ...(siteUrl
     ? { metadataBase: new URL(siteUrl), alternates: { canonical: "/" } }
     : {}),
   robots: { index: Boolean(siteUrl), follow: Boolean(siteUrl) },
   openGraph: {
-    title: "La Contra Tech — Tecnología con visión de futuro",
+    title: "La Contra Tech — Creamos tecnología que hace crecer tu negocio",
     description:
-      "Conoce Pendiente, UrbanAI, Abel y nuestro desarrollo de software a medida.",
+      "Páginas web, aplicaciones, sistemas e infraestructura para empresas. Conoce nuestros servicios y cuéntanos tu proyecto.",
     siteName: "La Contra Tech, C.A.",
     locale: "es_VE",
     type: "website",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "La Contra Tech — Tecnología con visión de futuro",
+    title: "La Contra Tech — Creamos tecnología que hace crecer tu negocio",
     description:
-      "Software, inteligencia artificial e infraestructura. Explora nuestros productos y conceptos.",
+      "Páginas web, aplicaciones, sistemas e infraestructura para empresas. Conoce nuestros servicios y cuéntanos tu proyecto.",
     ...(siteUrl ? { images: [`${siteUrl}/social-image`] } : {}),
   },
   icons: { icon: "/assets/favicon.svg" },

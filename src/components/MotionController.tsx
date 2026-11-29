@@ -57,7 +57,6 @@ export default function MotionController() {
       type="button"
       className="motion-toggle"
       hidden={!ready}
-      aria-pressed={paused}
       disabled={reduced}
       onClick={() => setPaused((value) => !value)}
     >

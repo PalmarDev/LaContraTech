@@ -3,79 +3,59 @@ import CompanyLogo from "@/components/branding/CompanyLogo";
 export default function Empresa() {
   return (
     <>
-      <section className="solutions-section section-gap" id="soluciones">
+      <section className="solutions-section section-gap" id="soluciones" aria-labelledby="solutions-title">
         <div className="container solutions-grid">
           <div className="solutions-intro reveal">
-            <p className="micro-label mint-text">SOLUCIONES FLEXIBLES</p>
-            <h2>
-              La tecnología se adapta a <span>tu realidad.</span>
+            <h2 id="solutions-title">
+              Soluciones adaptadas a cada cliente
             </h2>
             <p>
-              Podemos desarrollar sobre la infraestructura que ya tienes o
-              planificar una solución integral con software, equipos,
-              instalación y acompañamiento.
+              Elegimos contigo cómo comenzar, según lo que tienes y lo que necesitas.
             </p>
           </div>
           <div className="options-stack reveal">
             <div className="option">
               <span className="option-index">A</span>
               <div>
-                <h3>Con tus propios equipos</h3>
+                <h3>Ya tienes equipos</h3>
                 <p>
-                  Integramos software y servicios sobre infraestructura
-                  compatible existente.
+                  Estudiamos cómo aprovechar la infraestructura compatible que posees.
                 </p>
               </div>
-              <span>↗</span>
             </div>
             <div className="option">
               <span className="option-index">B</span>
               <div>
-                <h3>Implementación por etapas</h3>
+                <h3>Quieres comenzar poco a poco</h3>
                 <p>
-                  Diseñamos un camino de adopción acorde con tus prioridades.
+                  Organizamos tu proyecto en etapas según tus prioridades.
                 </p>
               </div>
-              <span>↗</span>
             </div>
             <div className="option">
               <span className="option-index">C</span>
               <div>
-                <h3>Solución integral</h3>
+                <h3>Necesitas una solución completa</h3>
                 <p>
-                  Coordinamos el desarrollo, aprovisionamiento, instalación e
-                  integración.
+                  Coordinamos el software, los equipos, la instalación y la integración.
                 </p>
               </div>
-              <span>↗</span>
             </div>
           </div>
         </div>
       </section>
-      <section className="company-section" id="nosotros">
+      <section className="company-section" id="nosotros" aria-labelledby="company-title">
         <div className="container company-grid">
           <div className="company-head reveal">
-            <p className="micro-label mint-text">SOBRE NOSOTROS</p>
-            <h2>
-              La Contra Tech<span>.</span>
+            <h2 id="company-title">
+              Tecnología venezolana para empresas que quieren avanzar.
             </h2>
-            <p className="company-tagline">
-              Ingeniería con identidad. Innovación con propósito.
-            </p>
             <p>
-              Somos una empresa tecnológica venezolana que construye soluciones
-              de software, inteligencia artificial e infraestructura con mirada
-              de largo plazo. Nuestro portafolio combina productos propios con
-              ingeniería a la medida.
+              Somos La Contra Tech, C.A., una empresa tecnológica venezolana
+              dedicada al desarrollo de software, inteligencia artificial e
+              infraestructura. Creamos soluciones propias y ayudamos a otras
+              empresas a convertir sus ideas y necesidades en herramientas útiles.
             </p>
-            <div className="tech-tags">
-              <span>Next.js / React</span>
-              <span>Java / Spring</span>
-              <span>Python / IA</span>
-              <span>PostgreSQL</span>
-              <span>Edge Computing</span>
-              <span>Cloud & Infra</span>
-            </div>
           </div>
           <div className="company-signature reveal">
             <CompanyLogo
@@ -85,8 +65,8 @@ export default function Empresa() {
             />
             <small>DISEÑAMOS · CONECTAMOS · CONSTRUIMOS</small>
             <div className="company-sig-bottom">
-              <span>2026</span>
-              <span>MARACAIBO, VENEZUELA</span>
+              <span>LA CONTRA TECH, C.A.</span>
+              <span>VENEZUELA</span>
             </div>
           </div>
         </div>

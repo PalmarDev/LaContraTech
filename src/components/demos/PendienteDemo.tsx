@@ -144,24 +144,19 @@ export default function PendienteDemo() {
           PENDIENTE / IMPULSADO POR VISION AI
         </div>
         <h3>
-          Tu espacio tiene cámaras.
-          <br />
-          <span>Ahora puede tener información.</span>
+          Así podría ayudarte Pendiente.
         </h3>
         <p>
-          Pendiente transforma imágenes de cámaras compatibles en información
-          visual para supervisar espacios y consultar eventos. Estamos
-          preparando el producto para sus primeras experiencias piloto.
+          Explora ejemplos de zonas restringidas, personas detectadas y revisión
+          de eventos. Son simulaciones de uso, no instalaciones reales.
         </p>
         <div className="capabilities">
           <span>Zonas restringidas</span>
           <span>Detección de personas</span>
           <span>Registro de eventos</span>
-          <span>Reglas configurables</span>
         </div>
         <div className="demo-switch-label">
-          <span className="live-dot"></span> EXPLORA UNA SIMULACIÓN DE LAS
-          CAPACIDADES
+          Elige un ejemplo
         </div>
         <div
           className="scenario-buttons"
@@ -219,7 +214,7 @@ export default function PendienteDemo() {
           {autoplay ? "Pausar escenarios" : "Reproducir escenarios"}
         </button>
         <a className="text-link" href="#contacto">
-          Solicitar información sobre Pendiente{" "}
+          Consultar sobre Pendiente{" "}
           <span aria-hidden="true">↗</span>
         </a>
       </div>
@@ -289,7 +284,7 @@ export default function PendienteDemo() {
             </div>
             <div>
               <small>MODALIDAD</small>
-              <b>Analítica local</b>
+              <b>Ejemplo ilustrativo</b>
             </div>
             <div className="metric-signal">
               <small>TIPO</small>

@@ -111,13 +111,12 @@ export default function Navigation() {
                 setMenuOpen(false);
             }}
           >
-            <a href="#pendiente">Pendiente</a>
-            <a href="#urbanai">UrbanAI</a>
-            <a href="#abel">Abel</a>
-            <a href="#desarrollo">Desarrollo</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#productos">Productos</a>
+            <a href="#como-trabajamos">Cómo trabajamos</a>
             <a href="#nosotros">Empresa</a>
             <a href="#contacto" className="nav-contact">
-              Conversemos <span aria-hidden="true">↗</span>
+              Contacto <span aria-hidden="true">↗</span>
             </a>
           </div>
         </nav>

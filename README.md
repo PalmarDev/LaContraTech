@@ -57,7 +57,8 @@ configured origin is required for absolute sharing metadata. No deployment is im
 ## Structure and interaction
 
 - `src/app`: App Router entry, metadata, robots, sitemap and social card.
-- `src/components/sections`: Hero, Pendiente, UrbanAI, Abel, Desarrollo, Empresa and Contacto.
+- `src/components/sections`: Hero; Desarrollo (six services); Pendiente, UrbanAI and
+  Abel; Proceso (four steps); Empresa (engagement options and company); Contacto.
 - `src/components/demos/PendienteDemo.tsx`: synthetic scenarios and optional playback.
 - `src/components/Navigation.tsx`: mobile disclosure, Escape/focus recovery and scroll indicator.
 - `src/components/MotionController.tsx`: pause control, reduced motion and hidden-section lifecycle.
@@ -69,7 +70,7 @@ configured origin is required for absolute sharing metadata. No deployment is im
 - `src/components/branding/CompanyLogo.tsx`: shared official logo with white/dark
   variants; routes and image dimensions live in `src/lib/branding.ts`.
 
-The seven content sections render on the server; only navigation, motion preferences
+The content sections render on the server; only navigation, motion preferences
 and demo state require client JavaScript. Product information and contact remain available
 without JavaScript. The mobile navigation expands into normal links in that mode.
 
@@ -77,6 +78,12 @@ Use the scenario tabs with a pointer or Left/Right, Home and End. Tab enters the
 scenario and then its description. Switching tabs stops playback. Playback is opt-in,
 pauses outside the viewport or in a hidden tab, and follows the page motion control.
 Operating-system reduced motion disables automatic playback and preserves static scenes.
+The commercial reading order is hero, services, products, process, engagement options,
+company and contact. On mobile the message and service/contact actions precede the
+animated brand scene. The original `#desarrollo` anchor remains inside services;
+new navigation uses `#servicios`, `#productos` and `#como-trabajamos`.
+Each service leads to contact. The three contact topics open the same configured public
+channel; no form submission, stored request or message delivery is implied by a click.
 Inactive descriptions use native hidden-until-found after hydration where supported,
 with a normal hidden fallback and selection synchronized on find-in-page.
 

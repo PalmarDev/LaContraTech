@@ -10,39 +10,34 @@ export default function Abel() {
       >
         <div className="container split-grid split-grid--abel">
           <div className="split-copy reveal">
-            <p className="micro-label mint-text">
-              INNOVACIÓN EN MOVILIDAD · 03 / 04
-            </p>
-            <span className="stage-label">INVESTIGACIÓN Y PROTOTIPADO</span>
+            <span className="stage-label">INVESTIGACIÓN Y PROTOTIPO</span>
             <h2 id="abel-title">
-              Abel.
-              <br />
-              Un nuevo sentido de <em>atención</em> en la vía.
+              Abel — Asistencia para motociclistas
             </h2>
             <p>
-              Exploramos un sistema de asistencia para motocicletas y vehículos
-              que combine visión por computadora, sensores de proximidad,
-              posicionamiento GPS y alertas comprensibles para el conductor.
+              Desarrollamos el concepto de un dispositivo que combinará cámaras,
+              sensores y avisos para ofrecer información útil al motociclista
+              durante sus recorridos.
             </p>
             <div className="abel-stats">
               <div>
                 <span className="abel-stat-icon">◉</span>
-                <b>Visión del entorno</b>
-                <small>Cámaras y análisis visual</small>
+                <b>Cámaras</b>
+                <small>Observar el entorno</small>
               </div>
               <div>
                 <span className="abel-stat-icon">◌</span>
-                <b>Sensores cercanos</b>
-                <small>Proximidad y contexto</small>
+                <b>Sensores</b>
+                <small>Explorar distancias</small>
               </div>
               <div>
                 <span className="abel-stat-icon">⌖</span>
-                <b>Rutas y alertas</b>
-                <small>GPS y avisos en estudio</small>
+                <b>Avisos</b>
+                <small>Información en estudio</small>
               </div>
             </div>
             <a className="text-link" href="#contacto">
-              Conocer la visión de Abel <span aria-hidden="true">↗</span>
+              Consultar sobre Abel <span aria-hidden="true">↗</span>
             </a>
           </div>
           <div className="abel-visual reveal">
@@ -76,8 +71,7 @@ export default function Abel() {
               </span>
             </div>
             <div className="abel-visual-footer">
-              <span>MÁS INFORMACIÓN. MEJORES DECISIONES.</span>
-              <span>✦ · 03</span>
+              <span>VISUALIZACIÓN DEL CONCEPTO EN ESTUDIO</span>
             </div>
           </div>
         </div>
