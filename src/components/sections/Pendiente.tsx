@@ -1,5 +1,6 @@
 import PendienteDemo from "@/components/demos/PendienteDemo";
 import CompanyLogo from "@/components/branding/CompanyLogo";
+import { pendienteWebsite } from "@/lib/site-config";
 export default function Pendiente() {
   return (
     <>
@@ -38,6 +39,9 @@ export default function Pendiente() {
               <span>Un producto de La Contra Tech, C.A.</span>
             </p>
             <CompanyLogo width={138} sizes="138px" />
+            <a className="text-link" href={pendienteWebsite} target="_blank" rel="noopener noreferrer">
+              Visitar página de Pendiente <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
         <PendienteDemo />

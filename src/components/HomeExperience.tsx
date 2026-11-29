@@ -9,6 +9,7 @@ import Contacto from "@/components/sections/Contacto";
 import Navigation from "@/components/Navigation";
 import MotionController from "@/components/MotionController";
 import Footer from "@/components/Footer";
+import { pendienteWebsite } from "@/lib/site-config";
 
 export default function HomeExperience() {
   return (
@@ -23,7 +24,7 @@ export default function HomeExperience() {
             <h2 id="products-title">Nuestros productos</h2>
             <p>Además de desarrollar soluciones para tu empresa, creamos proyectos propios. Conoce para qué servirán y en qué etapa se encuentran.</p>
             <div className="product-jumps">
-              <a className="text-link" href="#pendiente">Conoce Pendiente <span aria-hidden="true">↓</span></a>
+              <a className="text-link" href={pendienteWebsite} target="_blank" rel="noopener noreferrer">Conoce Pendiente <span aria-hidden="true">↗</span></a>
               <a className="text-link" href="#urbanai">Explora UrbanAI <span aria-hidden="true">↓</span></a>
               <a className="text-link" href="#abel">Conoce el proyecto Abel <span aria-hidden="true">↓</span></a>
             </div>

@@ -36,7 +36,7 @@ before building. Restart the development server after environment changes. Produ
 metadata and contact links are generated at build time; rebuild before release.
 
 - `CONTACT_URL`: defaults to the project-supplied Instagram channel,
-  https://www.instagram.com/pendiente.vzla/. Replace only with a confirmed corporate
+  https://www.instagram.com/lacontratech.c.a/ (`@lacontratech.c.a`). Replace only with a confirmed corporate
   channel. A WhatsApp URL such as an approved `https://wa.me/` link automatically changes
   the button label. No corporate phone number is invented or included here.
 - `SITE_URL`: the confirmed HTTPS origin, with no path, credentials, query or fragment.
@@ -84,6 +84,9 @@ animated brand scene. The original `#desarrollo` anchor remains inside services;
 new navigation uses `#servicios`, `#productos` and `#como-trabajamos`.
 Each service leads to contact. The three contact topics open the same configured public
 channel; no form submission, stored request or message delivery is implied by a click.
+**Conoce Pendiente** in the overview and **Visitar página de Pendiente** in its section
+open the owner-supplied product website, https://pendiente-web.vercel.app/, in a new tab.
+The separate **Consultar sobre Pendiente** action still leads to company contact.
 Inactive descriptions use native hidden-until-found after hydration where supported,
 with a normal hidden fallback and selection synchronized on find-in-page.
 

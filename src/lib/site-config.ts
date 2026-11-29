@@ -1,4 +1,6 @@
-const defaultContact = "https://www.instagram.com/pendiente.vzla/";
+const defaultContact = "https://www.instagram.com/lacontratech.c.a/";
+
+export const pendienteWebsite = "https://pendiente-web.vercel.app/";
 
 function publicHttpsUrl(value: string, setting: string): URL {
   let url: URL;
@@ -47,7 +49,7 @@ export const contact = {
   channel: whatsapp
     ? "WhatsApp corporativo"
     : contactUrl.href === defaultContact
-      ? "@pendiente.vzla"
+      ? "@lacontratech.c.a"
       : "Contacto corporativo",
 };
 
