@@ -1,16 +1,17 @@
 import { contact } from "@/lib/site-config";
+import CompanyLogo from "@/components/branding/CompanyLogo";
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-top">
         <a className="footer-logo" href="#inicio">
-          LA CONTRA <b>TECH</b>
-          <small>C.A.</small>
+          <CompanyLogo width={208} className="company-logo--footer" />
         </a>
         <p>
-          Software, inteligencia artificial e infraestructura para nuevas
-          posibilidades.
+          <strong>La Contra Tech, C.A.</strong>
+          Desarrollo de software · Inteligencia artificial · Infraestructura
+          tecnológica.
         </p>
         <a href={contact.href} target="_blank" rel="noopener noreferrer">
           {contact.channel} ↗
@@ -18,7 +19,7 @@ export default function Footer() {
       </div>
       <div className="container footer-bottom">
         <span>
-          © 2026 La Contra Tech, C.A. · Todos los derechos reservados.
+          © La Contra Tech, C.A. Todos los derechos reservados.
         </span>
         <span>Propiedad intelectual de Gabriel Palmar.</span>
         <span>Visualizaciones ilustrativas de productos y conceptos.</span>

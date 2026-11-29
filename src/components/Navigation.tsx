@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import CompanyLogo from "@/components/branding/CompanyLogo";
 
 export default function Navigation() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -77,15 +78,12 @@ export default function Navigation() {
             className="brand"
             aria-label="La Contra Tech, inicio"
           >
-            <span className="brand-logo" aria-hidden="true">
-              <span className="brand-logo-l">L</span>
-              <span className="brand-logo-c">C</span>
-              <span className="brand-spark" />
-            </span>
-            <span className="brand-words">
-              LA CONTRA <b>TECH</b>
-              <small>C.A. · VENEZUELA</small>
-            </span>
+            <CompanyLogo
+              width={190}
+              className="company-logo--header"
+              sizes="(max-width: 650px) 160px, 190px"
+              priority
+            />
           </a>
           <button
             ref={toggle}

@@ -1,3 +1,5 @@
+import CompanyLogo from "@/components/branding/CompanyLogo";
+
 export default function Hero() {
   return (
     <>
@@ -14,14 +16,13 @@ export default function Hero() {
               <span className="eyebrow-line"></span> EST. 2026
             </div>
             <h1 id="hero-title">
-              Tecnología que <span className="text-outline">observa.</span>
-              <br />
-              <span className="mint-gradient">Ideas que transforman.</span>
+              Transformamos ideas en soluciones tecnológicas inteligentes.
             </h1>
             <p>
-              Conectamos inteligencia artificial, software e infraestructura
-              para convertir necesidades reales en soluciones que impulsan
-              negocios, instituciones y ciudades.
+              En La Contra Tech, C.A. desarrollamos software, inteligencia
+              artificial e infraestructura tecnológica para convertir
+              necesidades reales en soluciones que impulsan negocios,
+              instituciones y ciudades.
             </p>
             <div className="hero-ctas">
               <a className="btn btn-primary" href="#pendiente">
@@ -45,7 +46,7 @@ export default function Hero() {
           <div
             className="hero-visual reveal is-visible"
             role="img"
-            aria-label="Ilustración digital de los productos La Contra Tech"
+            aria-label="La Contra Tech, C.A., junto a sus productos Pendiente, UrbanAI y Abel"
           >
             <div className="visual-glow"></div>
             <div className="hero-hud hero-hud--top">
@@ -57,9 +58,14 @@ export default function Hero() {
               <div className="hero-core-ring r1"></div>
               <div className="hero-core-ring r2"></div>
               <div className="hero-core-ring r3"></div>
-              <div className="hero-core-center">
-                <span>LC</span>
-                <small>VISION · CODE · IMPACT</small>
+              <div className="hero-company-identity">
+                <CompanyLogo
+                  width={360}
+                  className="company-logo--hero"
+                  sizes="(max-width: 650px) 260px, (max-width: 1170px) 300px, 360px"
+                  priority
+                  alt=""
+                />
               </div>
             </div>
             <div className="hero-node hero-node--a">

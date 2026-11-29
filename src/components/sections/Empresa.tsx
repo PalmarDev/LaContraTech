@@ -1,3 +1,5 @@
+import CompanyLogo from "@/components/branding/CompanyLogo";
+
 export default function Empresa() {
   return (
     <>
@@ -76,11 +78,11 @@ export default function Empresa() {
             </div>
           </div>
           <div className="company-signature reveal">
-            <span>
-              LA CONTRA
-              <br />
-              TECH
-            </span>
+            <CompanyLogo
+              width={400}
+              className="company-logo--signature"
+              sizes="(max-width: 650px) 270px, (max-width: 900px) 400px, 30vw"
+            />
             <small>DISEÑAMOS · CONECTAMOS · CONSTRUIMOS</small>
             <div className="company-sig-bottom">
               <span>2026</span>

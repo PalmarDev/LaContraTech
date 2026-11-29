@@ -1,4 +1,5 @@
 import PendienteDemo from "@/components/demos/PendienteDemo";
+import CompanyLogo from "@/components/branding/CompanyLogo";
 export default function Pendiente() {
   return (
     <>
@@ -29,6 +30,14 @@ export default function Pendiente() {
                 instituciones.
               </p>
             </div>
+          </div>
+          <div className="product-endorsement">
+            <p>
+              Pendiente, vigilancia inteligente impulsada por{" "}
+              <strong>Vision AI</strong>.
+              <span>Un producto de La Contra Tech, C.A.</span>
+            </p>
+            <CompanyLogo width={138} sizes="138px" />
           </div>
         </div>
         <PendienteDemo />

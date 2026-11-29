@@ -64,6 +64,10 @@ configured origin is required for absolute sharing metadata. No deployment is im
 - `src/lib/site-config.ts`: public contact/origin validation and shared link data.
 - `src/app/globals.css`: supplied design system, responsive layouts and CSS animation.
 - `public/assets`: original local SVG artwork, preserved without modification.
+- `public/branding`: owner-supplied corporate PNG originals, lossless transparent web
+  crops and provenance notes; faithful SVG vectorization remains pending.
+- `src/components/branding/CompanyLogo.tsx`: shared official logo with white/dark
+  variants; routes and image dimensions live in `src/lib/branding.ts`.
 
 The seven content sections render on the server; only navigation, motion preferences
 and demo state require client JavaScript. Product information and contact remain available
