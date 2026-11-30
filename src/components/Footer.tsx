@@ -1,4 +1,4 @@
-import { contact } from "@/lib/site-config";
+import { companyContact } from "@/lib/site-config";
 import CompanyLogo from "@/components/branding/CompanyLogo";
 
 export default function Footer() {
@@ -13,9 +13,10 @@ export default function Footer() {
           Desarrollo de software · Inteligencia artificial · Infraestructura
           tecnológica.
         </p>
-        <a href={contact.href} target="_blank" rel="noopener noreferrer">
-          {contact.channel} ↗
-        </a>
+        <div className="footer-contact">
+          <a href={companyContact.emailHref}>{companyContact.email}</a>
+          <a href="#contacto">Todos los canales de contacto <span aria-hidden="true">↑</span></a>
+        </div>
       </div>
       <div className="container footer-bottom">
         <span>

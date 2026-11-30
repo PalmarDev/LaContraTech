@@ -38,7 +38,10 @@ metadata and contact links are generated at build time; rebuild before release.
 - `CONTACT_URL`: defaults to the project-supplied Instagram channel,
   https://www.instagram.com/lacontratech.c.a/ (`@lacontratech.c.a`). Replace only with a confirmed corporate
   channel. A WhatsApp URL such as an approved `https://wa.me/` link automatically changes
-  the button label. No corporate phone number is invented or included here.
+  the button label. Official email, telephone and Instagram details are maintained
+  in `companyContact` in `src/lib/site-config.ts` and remain visible independently
+  of the configurable inquiry channel. Email uses `mailto:` and telephone uses `tel:`;
+  these open the visitor's configured applications without sending a message or placing a call automatically.
 - `SITE_URL`: the confirmed HTTPS origin, with no path, credentials, query or fragment.
   Leave empty for local previews. Empty disables indexing, omits canonical/social URLs,
   returns an empty sitemap and disallows crawling in robots.txt. Once set, canonical,
@@ -96,8 +99,9 @@ Pendiente is preparing for controlled pilots; UrbanAI is a development vision fo
 mobility analytics with human review; Abel is research and prototyping. These are
 commercial illustrations, not live footage, automatic fines, deployment results or
 proven safety features. No customers, certifications, investment amounts or production
-performance claims are invented. Contact availability and channel ownership require
-the company's confirmation before public release.
+performance claims are invented. The company supplied its official email, telephone
+and Instagram account for this website. External channel availability and the
+visitor's configured mail/telephone applications remain outside the website's control.
 
 Copyright La Contra Tech, C.A. Intellectual property of Gabriel Palmar. The original
 artwork notices identify ownership; they do not prevent copying.

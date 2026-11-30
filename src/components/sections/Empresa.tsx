@@ -26,9 +26,10 @@ export default function Empresa() {
             <div className="option">
               <span className="option-index">B</span>
               <div>
-                <h3>Quieres comenzar poco a poco</h3>
+                <h3>Quieres iniciar paso a paso</h3>
                 <p>
-                  Organizamos tu proyecto en etapas según tus prioridades.
+                  Podemos desarrollar tu proyecto por etapas, comenzando por lo
+                  que más necesitas y ampliándolo a medida que tu negocio avance.
                 </p>
               </div>
             </div>

@@ -1,5 +1,14 @@
 const defaultContact = "https://www.instagram.com/lacontratech.c.a/";
 
+export const companyContact = {
+  email: "palmardev.contact@gmail.com",
+  emailHref: "mailto:palmardev.contact@gmail.com",
+  phone: "+58 412 640 7010",
+  phoneHref: "tel:+584126407010",
+  instagram: "@lacontratech.c.a",
+  instagramHref: defaultContact,
+};
+
 export const pendienteWebsite = "https://pendiente-web.vercel.app/";
 
 function publicHttpsUrl(value: string, setting: string): URL {

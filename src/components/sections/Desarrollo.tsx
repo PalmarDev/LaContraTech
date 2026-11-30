@@ -35,8 +35,8 @@ export default function Desarrollo() {
   return (
     <section className="dev-section commercial-services" id="servicios" aria-labelledby="dev-title">
       <div className="container commercial-heading reveal" id="desarrollo">
-        <h2 id="dev-title">¿Qué ofrecemos?</h2>
-        <p>Soluciones para comercios, emprendedores, hoteles, instituciones y empresas.</p>
+        <h2 id="dev-title">Nuestros Servicios</h2>
+        <p>Soluciones para el sector comercial, institucional, empresarial, industrial y de emprendimiento.</p>
       </div>
       <div className="container service-grid reveal">
         {services.map((service) => (
